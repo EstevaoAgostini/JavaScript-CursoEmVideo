@@ -1,0 +1,24 @@
+body {
+    background-color: rgb(97, 7, 7);
+    font-family: Arial, Helvetica, sans-serif;
+}
+header {
+    color: white;
+    text-align: center;
+}
+
+section {
+    text-align: left;
+    background-color: white;
+    border-radius: 15px;
+    padding: 15px;
+    width: 500px;
+    margin: auto;
+    box-shadow: rgba(0, 0, 0, 0.795) 5px 5px 10px;
+}
+
+footer {
+    color: white;
+    text-align: center;
+    font-style: italic;
+}

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Verificador de País</title>
+</head>
+<body>
+    <h1>Verificador de País</h1>
+    <p>Qual é o seu país?</p>
+    <input type="text" id="pais"> <input type="button" value="Verificar" onclick="verificar()">
+    <div id="resultado"></div>
+
+    <script>
+        function verificar() {
+            var pais = document.getElementById("pais").value;
+            var resultado = document.getElementById("resultado");
+            resultado.innerHTML = `Vivendo em ${pais}:`
+            if (pais == "Brasil") {
+                resultado.innerHTML += ` Brasileiro!`
+            } else{
+                resultado.innerHTML += ` Estrangeiro!`
+            }
+        }
+    </script>
+</body>
+</html>

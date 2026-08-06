@@ -1,0 +1,28 @@
+body {
+    background-color: rgb(95, 0, 71);
+    font-family: Arial, Helvetica, sans-serif;
+}
+header {
+    color: white;
+    text-align: center;
+}
+
+section {
+    text-align: left;
+    background-color: white;
+    border-radius: 15px;
+    padding: 15px;
+    width: 500px;
+    margin: auto;
+    box-shadow: rgba(0, 0, 0, 0.795) 5px 5px 10px;
+}
+
+footer {
+    color: white;
+    text-align: center;
+    font-style: italic;
+}
+
+select#flista {
+    width: 150px;
+}

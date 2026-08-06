@@ -1,0 +1,33 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+header {
+    text-align: center;
+    color: white;
+}
+
+section {
+    background-color: white;
+    border-radius: 15px;
+    padding: 15px;
+    width: 500px;
+    margin: auto;
+    box-shadow: rgba(0, 0, 0, 0.795) 5px 5px 10px;
+}
+
+div {
+    text-align: center;
+    padding: 10px;
+}
+
+img {
+    height: 300px;
+    border-radius: 15px;
+}
+
+footer {
+    font-style: italic;
+    text-align: center;
+    color: white;
+}
